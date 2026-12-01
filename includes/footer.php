@@ -1,0 +1,1 @@
+</section><footer class="footer">© <?=date('Y')?> <?=e(setting('laundry_name',APP_NAME))?> <span>Built for better laundry operations.</span></footer></main></div><script src="<?=e(url('assets/js/app.js'))?>"></script><script>lucide.createIcons();</script></body></html>
